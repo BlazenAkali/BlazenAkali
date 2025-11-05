@@ -46,6 +46,25 @@ LinkedIn: [Jhos Judiel Cuenca](www.linkedin.com/in/jhos-cuenca)
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-original.svg" height="60" alt="trello logo"  />
   <img width="12" />  
 </div>
+
+---
+
+## Projects
+
+### ECO Tower Defense: An Exploration of Environmental Awareness through the Lens of a Tower Defense Game
+- Designed with Adobe XD
+- Developed with Unity
+- Aligned with the Sustainable Development Goal 13
+- Gamification for Environmental Awareness
+
+### Escape the Chasm
+- Designed with Figma
+- Developed with Phaser, and Typescript
+- Submitted through multiple hackathons
+- A post-apocalyptic WEB3 game
+
+
+
 <!--
 **BlazenAkali/BlazenAkali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
